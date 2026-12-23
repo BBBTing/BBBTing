@@ -1,12 +1,13 @@
 # Hi, I'm William Lee (Him Ting)
 
-**Computer Science Undergraduate @ HKUST** | **Backend, Systems & Full-Stack Software Engineer**
+**BEng Computer Science @ HKUST** | **Backend, Systems & Full-Stack Software Engineer**
 
-I focus on **backend architecture, core systems logic, automation tooling, and technical project delivery** — building practical software that solves real bottlenecks.
+I build backend services, full-stack web platforms, and Python/FFmpeg production automation tools — from system architecture through verified delivery.
 
 - **Web CV / Portfolio**: [https://bbbting.github.io](https://bbbting.github.io)
+- **LinkedIn**: [https://www.linkedin.com/in/william-lee-him-ting](https://www.linkedin.com/in/william-lee-him-ting/)
 - **Contact**: `williamlee0715@gmail.com`
-- **Education**: Undergraduate in Computer Science @ **HKUST** · Higher Diploma in Software Engineering **(Distinction, Award GPA 3.83/4.00)** @ **IVE**
+- **Education**: BEng in Computer Science @ **HKUST** (2025–2028) · Higher Diploma in Software Engineering **(Distinction, Award GPA 3.83/4.00)** @ **IVE**
 
 ---
 
