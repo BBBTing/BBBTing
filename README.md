@@ -6,7 +6,7 @@ I focus on **backend architecture, core systems logic, automation tooling, and t
 
 - **Web CV / Portfolio**: [https://bbbting.github.io](https://bbbting.github.io)
 - **Contact**: `williamlee0715@gmail.com`
-- **Education**: BEng/BSc Computer Science @ **HKUST** · Higher Diploma in Software Engineering @ **IVE** (CGPA 3.9+)
+- **Education**: BEng/BSc Computer Science @ **HKUST** · Higher Diploma in Software Engineering @ **IVE** (CGPA 3.90/4.00, Straight A's in Core CS/SE Modules)
 
 ---
 
