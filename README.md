@@ -27,7 +27,7 @@ I build backend services, full-stack web platforms, and Python/FFmpeg production
 
 ## Technical Stack
 
-- **Languages**: Java 17, Python, C++, PHP, JavaScript / TypeScript, SQL, MIPS Assembly
-- **Backend & Systems**: Spring Boot 3, Spring Cloud (Eureka), REST APIs, Microservices, Jakarta EE, Node.js, MVC, GoF Design Patterns
-- **Data & Security**: MySQL, Firebase Realtime DB, SQLite, Stripe API, Google OAuth 2.0, JWT, Field-Level Encryption
-- **AI, Media & DevOps**: FFmpeg, whisper.cpp, PyTorch / YOLO, Gemini API, Git / GitHub, Maven, Gradle, macOS & Windows CLI
+- **Languages**: Java 17, C++, Python, PHP, HTML / CSS / JavaScript, SQL, MIPS Assembly
+- **Backend & Architecture**: Spring Boot 3, Spring Cloud (Eureka), REST APIs, Microservices, Jakarta EE 10, MVC, GoF Design Patterns
+- **Mobile, Data & Systems**: Android SDK, MySQL, SQLite, Firebase Realtime Database, OS & Network Fundamentals
+- **AI, Media & Tooling**: PyTorch / YOLO, FFmpeg, whisper.cpp, Gemini API, Git / GitHub, Maven, Gradle, macOS & Windows CLI
